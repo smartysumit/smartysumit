@@ -40,11 +40,11 @@ Before LeelaRam, I built and ran the e-commerce technology for a live jewellery 
 I write about Shopify merchandising, building software products and careers in India: more than 100 articles on the [LeelaRam Technologies blog](https://www.leelaramtechnologies.com/blog).
 
 <!-- BLOG-POST-LIST:START -->
+- [ATS Friendly Resume: What ATS Means, and How to Make a Resume It Can Read](https://www.leelaramtechnologies.com/blog/ats-friendly-resume-format-india)
 - [Shopify Bundles and Kits on Collection Pages: Where They Belong, How to Price Them and Where to Place Them](https://www.leelaramtechnologies.com/blog/shopify-bundles-and-kits-on-collection-pages)
 - [Thank You Email After an Interview: 7 Templates That Don&#39;t Sound Copied](https://www.leelaramtechnologies.com/blog/thank-you-email-after-interview-templates)
 - [“Why Do You Want to Join Our Company?” How to Answer, With 10 Sample Answers](https://www.leelaramtechnologies.com/blog/why-do-you-want-to-join-our-company-answers)
 - [Ecommerce Merchandising: The Complete Guide for Shopify Stores](https://www.leelaramtechnologies.com/blog/ecommerce-merchandising-guide-shopify)
-- [Notice Period and Notice Buyout in India: Rules, Calculation and How to Ask for Early Release](https://www.leelaramtechnologies.com/blog/notice-period-buyout-rules-india)
 <!-- BLOG-POST-LIST:END -->
 
 ## Work with us
