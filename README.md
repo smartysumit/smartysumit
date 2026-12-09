@@ -40,11 +40,11 @@ Before LeelaRam, I built and ran the e-commerce technology for a live jewellery 
 I write about Shopify merchandising, building software products and careers in India: more than 100 articles on the [LeelaRam Technologies blog](https://www.leelaramtechnologies.com/blog).
 
 <!-- BLOG-POST-LIST:START -->
+- [Shopify Collection Page Accessibility: Contrast, Focus, Screen Readers and Tap Targets](https://www.leelaramtechnologies.com/blog/shopify-collection-page-accessibility)
 - [Resume Kaise Banaye: रिज्यूमे बनाने का आसान तरीका, फ़ॉर्मेट और उदाहरण](https://www.leelaramtechnologies.com/blog/resume-kaise-banaye)
 - [Merchandising a New Shopify Store With No Sales Data: What to Show First, and How to Learn Fast](https://www.leelaramtechnologies.com/blog/merchandising-a-new-shopify-store-with-no-sales-data)
 - [ATS Friendly Resume: What ATS Means, and How to Make a Resume It Can Read](https://www.leelaramtechnologies.com/blog/ats-friendly-resume-format-india)
 - [Shopify Bundles and Kits on Collection Pages: Where They Belong, How to Price Them and Where to Place Them](https://www.leelaramtechnologies.com/blog/shopify-bundles-and-kits-on-collection-pages)
-- [Thank You Email After an Interview: 7 Templates That Don&#39;t Sound Copied](https://www.leelaramtechnologies.com/blog/thank-you-email-after-interview-templates)
 <!-- BLOG-POST-LIST:END -->
 
 ## Work with us
