@@ -40,11 +40,11 @@ Before LeelaRam, I built and ran the e-commerce technology for a live jewellery 
 I write about Shopify merchandising, building software products and careers in India: more than 100 articles on the [LeelaRam Technologies blog](https://www.leelaramtechnologies.com/blog).
 
 <!-- BLOG-POST-LIST:START -->
+- [Declaration in Resume: Format, Sample Wording, and When to Leave It Out](https://www.leelaramtechnologies.com/blog/declaration-in-resume-format)
 - [Shopify Landing Pages for Ads: Matching the Ad to the Collection Shoppers Land On](https://www.leelaramtechnologies.com/blog/shopify-collection-landing-pages-for-paid-ads)
 - [Skills for Resume: Examples by Role, and How to Prove Each One](https://www.leelaramtechnologies.com/blog/skills-for-resume-examples-india)
 - [Shopify Internal Linking: Menus, Breadcrumbs and Related Collections That Help Shoppers and Search](https://www.leelaramtechnologies.com/blog/shopify-internal-linking-menus-breadcrumbs-related-collections)
 - [Self Introduction in Hindi for Interview: Sample Answers in Hindi, Hinglish and English](https://www.leelaramtechnologies.com/blog/self-introduction-in-hindi-for-interview)
-- [Shopify Collection Page Accessibility: Contrast, Focus, Screen Readers and Tap Targets](https://www.leelaramtechnologies.com/blog/shopify-collection-page-accessibility)
 <!-- BLOG-POST-LIST:END -->
 
 ## Work with us
