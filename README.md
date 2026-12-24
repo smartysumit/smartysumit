@@ -40,11 +40,11 @@ Before LeelaRam, I built and ran the e-commerce technology for a live jewellery 
 I write about Shopify merchandising, building software products and careers in India: more than 100 articles on the [LeelaRam Technologies blog](https://www.leelaramtechnologies.com/blog).
 
 <!-- BLOG-POST-LIST:START -->
+- [New Year Sale on Shopify: Offers That Work, How to Set Them Up, and the Rule That Starts on 1 January](https://www.leelaramtechnologies.com/blog/new-year-sale-shopify-offers-india-2027)
 - [Merchandising After a Price Increase on Shopify: Collections, Compare-At Prices and What Shoppers See](https://www.leelaramtechnologies.com/blog/merchandising-after-a-price-increase-shopify)
 - [“Where Do You See Yourself in 5 Years?” How to Answer, With 12 Sample Answers](https://www.leelaramtechnologies.com/blog/where-do-you-see-yourself-in-5-years-answers)
 - [How to Run a Competitor Collection Page Audit, Ethically: A Framework for Shopify Merchants](https://www.leelaramtechnologies.com/blog/audit-competitor-shopify-collection-page-ethically)
 - [Declaration in Resume: Format, Sample Wording, and When to Leave It Out](https://www.leelaramtechnologies.com/blog/declaration-in-resume-format)
-- [Shopify Landing Pages for Ads: Matching the Ad to the Collection Shoppers Land On](https://www.leelaramtechnologies.com/blog/shopify-collection-landing-pages-for-paid-ads)
 <!-- BLOG-POST-LIST:END -->
 
 ## Work with us
